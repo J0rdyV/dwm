@@ -7,8 +7,9 @@ static const unsigned int snap      = 10;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
 static const char *fonts[]          = {
+	"JetBrains Mono NL Medium:pixelsize=15:style=Medium,Regular:antialias=true:autohint=true",
 	//"Cascadia Code:style=regular:pixelsize=18:antialias=true:autohint=true",
-	"Cascadia Code:style=SemiLight:size=12:antialias=true:autohint=true",
+	//"Cascadia Code:style=SemiLight:size=12:antialias=true:autohint=true",
 	//"Terminus:size=14:antialias=true:autohint=true",
 	/* "Misc Tamsyn:style=Regular:pixelsize=15", */
 	"Noto Emoji:size=10",
@@ -40,7 +41,7 @@ static const char col_orange[]     = "#fe8019";
 static const char *colors[][3]      = {
 	/*               fg         bg         border   */
 	[SchemeNorm] = { col_white, col_black, col_black },
-	[SchemeSel]  = { col_black, col_white,  col_yellow  },
+	[SchemeSel]  = { col_black, col_white,  col_orange  },
 };
 
 
